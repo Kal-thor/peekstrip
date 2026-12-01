@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Kal-thor",
+                "Email": "359705621+Kal-thor@users.noreply.github.com"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "A thin Windows-style strip at the end of the panel that shows the desktop",
+        "Icon": "user-desktop",
+        "Id": "io.github.kal_thor.peekstrip",
+        "License": "GPL-2.0-or-later",
+        "Name": "Peek Strip",
+        "Version": "1.0.0",
+        "Website": "https://github.com/Kal-thor/peekstrip",
+        "BugReportUrl": "https://github.com/Kal-thor/peekstrip/issues"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
